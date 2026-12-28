@@ -1,0 +1,41 @@
+group|question|expected section
+close|How many days of annual leave do I get?|Annual leave
+close|What is the hotel limit per night?|Hotels
+close|When are the core hours?|Core hours
+close|How long is the probation period?|Probation
+close|How long must a password be?|Passwords
+close|How much is the training budget?|Training budget
+reworded|I feel terrible and can't come in today, what do I do?|Sick leave
+reworded|My phone was taken on the tram|Lost or stolen devices
+reworded|We're having a baby, how much time off is there?|Parental leave
+reworded|Can I do my job from Spain for a month?|Remote work
+reworded|I didn't use all my holidays, are they gone in January?|Carrying leave over
+reworded|Can I take a customer out for dinner?|Client meals
+reworded|I got a strange message asking me to click something|Suspicious email
+reworded|My screen is old, how do I get another one?|New equipment
+reworded|Will the company pay for me to attend a conference?|Training budget
+reworded|Do I need to keep the receipt for a taxi?|Claiming expenses
+reworded|Am I allowed to fly business class?|Trains and flights
+reworded|Do I have to be online at 8 in the morning?|Core hours
+unrelated|What is photosynthesis?|
+unrelated|Who won the 1998 World Cup?|
+unrelated|How do I bake sourdough bread?|
+unrelated|What is the capital of Mongolia?|
+unrelated|Explain how black holes form|
+unrelated|Write a poem about the sea|
+heldout|How much notice should I give before going on holiday?|Annual leave
+heldout|Do I need a note from the doctor?|Sick leave
+heldout|What can I spend on a room in Paris?|Hotels
+heldout|How late can I hand in my receipts?|Claiming expenses
+heldout|Should I take the plane or go by rail?|Trains and flights
+heldout|I left my laptop in a cafe|Lost or stolen devices
+heldout|Is two-factor login required?|Passwords
+heldout|How many days can I stay home and work?|Remote work
+heldout|When do I hear if I passed my trial months?|Probation
+heldout|Who signs off on a course I want to take?|Training budget
+heldout-unrelated|How tall is Mount Everest?|
+heldout-unrelated|What is the best way to train a puppy?|
+heldout-unrelated|How does a car engine work?|
+heldout-unrelated|Which planets have rings?|
+heldout-unrelated|Translate good morning into Japanese|
+heldout-unrelated|What year did the Titanic sink?|
