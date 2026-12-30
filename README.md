@@ -20,7 +20,7 @@ question -> local embeddings -> top 3 passages -> Claude -> citation check -> an
 | `HandbookLoader` | Splits each Markdown file into one passage per section |
 | `PassageSearch` | Finds passages by meaning, with a minimum score |
 | `AnswerService` | Asks Claude to answer from the passages only, then checks the reply |
-| `Citations` | Finds `[1]` markers and spots invented ones |
+| `Citations` | Finds markers such as `[1]`, `[1, 2]` and `[1-3]`, and spots invented ones |
 
 ## Run it
 
